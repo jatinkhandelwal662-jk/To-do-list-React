@@ -41,11 +41,11 @@ function App() {
 
         <ul className="space-y-3">
           {todos.map((todo) => (
-            <li key={todo.id} className="flex justify-between items-center p-3 bg-gray-100 rounded-md hover:bg-gray-200">
+            <li key={todo.id} className="flex justify-between items-center p-3 bg-gray-100 rounded-md">
               <span onClick={() => handleToggleComplete(todo.id)} className={`flex-1 transition-colors 
               ${todo.completed ?'line-through text-gray-400':'text-gray-700'}`}> {todo.text}
               </span>
-              <button onClick={()=>handleDelete(todo.id)} className="px-3 py-1 text-sm bg-red-500 text-white rounded-md hover:bg-red-600">
+              <button onClick={()=>handleDelete(todo.id)} className="px-3 py-1 text-sm bg-red-500 text-white rounded-md">
                 Delete
               </button>
             </li>
